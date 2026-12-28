@@ -2,7 +2,7 @@
 
 **Un orto progettato in tre dimensioni, prima di prendere la vanga.**
 
-> Il codice è privato: queste immagini sono ricostruzioni: render di un orto inventato e dati inventati.
+> Il codice è privato: le immagini sono render di un orto inventato, con dati inventati.
 
 ![Orto in 3D](immagini/copertina.jpg)
 
@@ -52,7 +52,7 @@ Il progetto è personale e ancora in sviluppo. Al 28 dicembre 2026: 673 test aut
 
 ## Cosa ho imparato
 
-- Il 3D non è decorazione: è il modo più semplice per inserire i dati e controllarli con gli occhi.
+- Il 3D è il modo più semplice per inserire i dati e controllarli con gli occhi.
 - Vedere una cosa prima di costruirla evita gli errori più cari.
 
 ## Crediti
