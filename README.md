@@ -2,9 +2,9 @@
 
 **Un orto progettato in tre dimensioni, prima di prendere la vanga.**
 
-> Il codice è privato: queste immagini sono ricostruzioni con dati inventati.
+> Il codice è privato: queste immagini sono ricostruzioni: render di un orto inventato e dati inventati.
 
-![Orto in 3D](immagini/copertina.png)
+![Orto in 3D](immagini/copertina.jpg)
 
 ## Cosa risolve
 
@@ -19,14 +19,23 @@ Un orto si progetta quasi sempre a occhio. Poi si scopre che fra due bancali non
 </picture>
 </p>
 
-![Mockup: editor in tre dimensioni con bancali, serra e albero](immagini/1-editor.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="immagini/1-editor-stretto.webp">
+  <img src="immagini/1-editor.webp" width="100%" alt="Mockup: l’editor con quattro bancali e la serra">
+</picture>
 
-![Mockup: le ombre a tre ore diverse](immagini/2-ombre.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="immagini/2-ombre-stretto.webp">
+  <img src="immagini/2-ombre.webp" width="100%" alt="Render: le ombre dell’orto a tre ore diverse">
+</picture>
 
-![Mockup: avviso di passaggio troppo stretto](immagini/3-passaggio.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="immagini/3-passaggio-stretto.webp">
+  <img src="immagini/3-passaggio.webp" width="100%" alt="Mockup: la misura del passaggio fra due bancali, dopo la correzione">
+</picture>
 
 <p align="center">
-<img src="immagini/4-materiali.png" width="420" alt="Mockup: la lista dei materiali sul telefono">
+<img src="immagini/4-materiali.webp" width="410" alt="Mockup: la lista dei materiali sul telefono">
 </p>
 
 ## Scelte tecniche, in parole semplici
@@ -45,6 +54,10 @@ Il progetto è personale e ancora in sviluppo. Al 28 dicembre 2026: 673 test aut
 
 - Il 3D non è decorazione: è il modo più semplice per inserire i dati e controllarli con gli occhi.
 - Vedere una cosa prima di costruirla evita gli errori più cari.
+
+## Crediti
+
+Le viste dell’orto sono render fatti apposta (Blender), con materiali CC0 di [Poly Haven](https://polyhaven.com) e [ambientCG](https://ambientcg.com).
 
 ---
 
